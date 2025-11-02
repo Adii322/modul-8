@@ -1,0 +1,38 @@
+name: modul_8
+description: "Tugas Modul 8 - Navigasi dengan Argumen dan API FreeToGame"
+
+# Versi aplikasi
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.3.0  # Sesuaikan dengan versi Dart/Flutter yang kamu pakai
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP client untuk ambil data dari API
+  http: ^0.13.6
+
+  # Icon set tambahan (default iOS style)
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Rekomendasi linting (coding style & best practice)
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  # Aktifkan jika ingin menambahkan aset gambar
+  # assets:
+  #   - assets/images/
+
+  # Aktifkan jika ingin menambahkan custom font
+  # fonts:
+  #   - family: CustomFont
+  #     fonts:
+  #       - asset: assets/fonts/CustomFont-Regular.ttf
